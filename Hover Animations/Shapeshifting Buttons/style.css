@@ -1,0 +1,39 @@
+:root {
+    --background-color: #7f9172;
+    --button-color: #567568;
+    --button-color-hover: #B49594;
+    --text-color: #D5DFE5;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+#ButtonsCollumn {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    width: 40vw;
+    height: 90vh;
+    margin-top: 5vh; /*half of the height*/
+    justify-content: space-around;
+    align-content: center;
+}
+
+.Button {
+    text-decoration: none;
+    text-align: center;
+    background-color: var(--button-color);
+    border: none;
+    color: var(--text-color);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+    border-radius: 10px;
+    padding: 3vh 0vw 3vh 0vw;
+	transition: .8s cubic-bezier(0.75, -0.5, 0.25, 1.5);
+}
+
+.Button:hover {
+    padding: 10vh 0vw 10vh 0vw;
+    background-color: var(--button-color-hover);
+}
